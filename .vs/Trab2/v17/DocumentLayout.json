@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|c:\\users\\milyv\\downloads\\trabalho final\\trab2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|c:\\users\\milyv\\downloads\\trabalho final\\trab2\\playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|solutionrelative:playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|c:\\users\\milyv\\downloads\\trabalho final\\trab2\\playermusical.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|solutionrelative:playermusical.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|c:\\users\\milyv\\downloads\\trabalho final\\trab2\\musica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|solutionrelative:musica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|c:\\users\\milyv\\downloads\\trabalho final\\trab2\\musicas.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|solutionrelative:musicas.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|c:\\users\\milyv\\downloads\\trabalho final\\trab2\\listamusicas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|solutionrelative:listamusicas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|c:\\users\\milyv\\downloads\\trabalho final\\trab2\\arvoregenerosmusicais.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|solutionrelative:arvoregenerosmusicais.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|c:\\users\\milyv\\downloads\\trabalho final\\trab2\\filareproducao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|solutionrelative:filareproducao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|c:\\users\\milyv\\downloads\\trabalho final\\trab2\\historicoreproducao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0EB2E0D-BD57-DE51-712F-2FC2F76C6583}|Trab2.csproj|solutionrelative:historicoreproducao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Musica.cs",
+              "DocumentMoniker": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\Musica.cs",
+              "RelativeDocumentMoniker": "Musica.cs",
+              "ToolTip": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\Musica.cs",
+              "RelativeToolTip": "Musica.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:59:40.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FilaReproducao.cs",
+              "DocumentMoniker": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\FilaReproducao.cs",
+              "RelativeDocumentMoniker": "FilaReproducao.cs",
+              "ToolTip": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\FilaReproducao.cs",
+              "RelativeToolTip": "FilaReproducao.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAswFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:00:26.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ArvoreGenerosMusicais.cs",
+              "DocumentMoniker": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\ArvoreGenerosMusicais.cs",
+              "RelativeDocumentMoniker": "ArvoreGenerosMusicais.cs",
+              "ToolTip": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\ArvoreGenerosMusicais.cs",
+              "RelativeToolTip": "ArvoreGenerosMusicais.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAswH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:00:37.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerMusical.cs",
+              "DocumentMoniker": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\PlayerMusical.cs",
+              "RelativeDocumentMoniker": "PlayerMusical.cs",
+              "ToolTip": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\PlayerMusical.cs",
+              "RelativeToolTip": "PlayerMusical.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAwwMAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:59:29.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAPEAAAAAAAAAAAAqwFkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:57:26.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ListaMusicas.cs",
+              "DocumentMoniker": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\ListaMusicas.cs",
+              "RelativeDocumentMoniker": "ListaMusicas.cs",
+              "ToolTip": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\ListaMusicas.cs",
+              "RelativeToolTip": "ListaMusicas.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAswKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:59:54.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Playlist.cs",
+              "DocumentMoniker": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\Playlist.cs",
+              "RelativeDocumentMoniker": "Playlist.cs",
+              "ToolTip": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\Playlist.cs",
+              "RelativeToolTip": "Playlist.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:59:18.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "musicas.csv",
+              "DocumentMoniker": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\musicas.csv",
+              "RelativeDocumentMoniker": "musicas.csv",
+              "ToolTip": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\musicas.csv",
+              "RelativeToolTip": "musicas.csv",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAcwBABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2025-12-10T22:59:29.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HistoricoReproducao.cs",
+              "DocumentMoniker": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\HistoricoReproducao.cs",
+              "RelativeDocumentMoniker": "HistoricoReproducao.cs",
+              "ToolTip": "C:\\Users\\milyv\\Downloads\\Trabalho Final\\Trab2\\HistoricoReproducao.cs",
+              "RelativeToolTip": "HistoricoReproducao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:00:08.86Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\milyv\Downloads\Trabalho Final\Trab2\obj\Debug\net8.0\Trab2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\milyv\Downloads\Trabalho Final\Trab2\obj\Debug\net8.0\Trab2.AssemblyInfoInputs.cache
+C:\Users\milyv\Downloads\Trabalho Final\Trab2\obj\Debug\net8.0\Trab2.AssemblyInfo.cs
+C:\Users\milyv\Downloads\Trabalho Final\Trab2\obj\Debug\net8.0\Trab2.csproj.CoreCompileInputs.cache
+C:\Users\milyv\Downloads\Trabalho Final\Trab2\bin\Debug\net8.0\Trab2.exe
+C:\Users\milyv\Downloads\Trabalho Final\Trab2\bin\Debug\net8.0\Trab2.deps.json
+C:\Users\milyv\Downloads\Trabalho Final\Trab2\bin\Debug\net8.0\Trab2.runtimeconfig.json
+C:\Users\milyv\Downloads\Trabalho Final\Trab2\bin\Debug\net8.0\Trab2.dll
+C:\Users\milyv\Downloads\Trabalho Final\Trab2\bin\Debug\net8.0\Trab2.pdb
+C:\Users\milyv\Downloads\Trabalho Final\Trab2\obj\Debug\net8.0\Trab2.dll
+C:\Users\milyv\Downloads\Trabalho Final\Trab2\obj\Debug\net8.0\refint\Trab2.dll
+C:\Users\milyv\Downloads\Trabalho Final\Trab2\obj\Debug\net8.0\Trab2.pdb
+C:\Users\milyv\Downloads\Trabalho Final\Trab2\obj\Debug\net8.0\Trab2.genruntimeconfig.cache
+C:\Users\milyv\Downloads\Trabalho Final\Trab2\obj\Debug\net8.0\ref\Trab2.dll
